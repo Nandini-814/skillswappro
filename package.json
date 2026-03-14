@@ -1,0 +1,10 @@
+{
+  "name": "skillswap-fixed",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "serve -s dist"
+  }
+}

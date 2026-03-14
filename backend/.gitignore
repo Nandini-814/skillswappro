@@ -1,0 +1,12 @@
+node_modules/
+*.log
+.env
+.vite/
+.vscode/
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+
+# Keep upload directories but ignore actual uploaded files
+uploads/**/*
+!uploads/**/.gitkeep
